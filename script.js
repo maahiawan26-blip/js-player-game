@@ -145,18 +145,35 @@
 
 // Digit Password Generator
 
-// Step 1: Empty password variable
-let password = "";
 
-// Step 2: Loop chalana (5 digits ke liye)
-for (let i = 0; i < 5; i++) {
+// let password = "";
 
-    // Step 3: Random number (0–9)
-    let randomNum = Math.floor(Math.random() * 10);
 
-    // Step 4: Password me add karna
-    password += randomNum;
-}
+// for (let i = 0; i < 5; i++) {
 
-// Step 5: Print password
-console.log("Generated Password: " + password);
+    
+//     let randomNum = Math.floor(Math.random() * 10);
+
+   
+//     password += randomNum;
+// }
+
+
+// console.log("Generated Password: " + password);
+
+
+
+
+
+
+
+// date and time=====
+
+var rightNow = new Date()
+console.log(typeof rightNow);
+
+var rightNow = rightNow .toString()
+console.log(typeof rightNowStr);
+console.log(rihtNowStr);
+console.log(rightNowStr .slice(0,4));
+console,log()
